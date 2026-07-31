@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend's Day!</title>
+    <style>
+        body {
+            background-color: #fce4ec;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #4a4a4a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 { color: #d81b60; font-size: 24px; }
+        .question-box { margin-bottom: 25px; }
+        input {
+            padding: 10px;
+            width: 70%;
+            border: 2px solid #f8bbd0;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #d81b60;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+        button:hover { background-color: #c2185b; }
+        .secret-paragraph {
+            display: none;
+            background-color: #f8bbd0;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            color: #880e4f;
+            font-style: italic;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>💕 Happy Girlfriend's Day, My Love 💕</h1>
+        <p>Answer the questions below to unlock something beautiful👉🏻👈🏻...</p>
+
+        <!-- Question 1 -->
+        <div class="question-box">
+            <p><strong>1. I happen every single day right before we finally say goodnight. It's our special little ritual👉🏻👈🏻, and it always involves you making me feel like the luckiest person alive by calling me by our favorite word. What am I?</strong></p>
+            <input type="text" id="ans1" placeholder="Type your answer...">
+            <button onclick="checkAnswer(1, 'treasure')">Unlock</button>
+            <div id="para1" class="secret-paragraph">
+                <strong>Unlocked! 🩷🤭</strong><br>
+                26-02-2026 "treasure",a week after we came together you called me that, and I still remember the goosebumps and the happy dance I did with my legs after that moment🫠.. love its been months since that day..and I cant see the end of it. You are a blessing to me..something that my heart clings on. You never made me feel unloved🫠 literally..thats really unimaginable for me. For someone as kind and loving as you fell for anuj?🥹 I spent the first 3 months figuring out that if its actually real🫠..turns out it was. everything was, everything is real. I have you and you never changed for me🩷 This is our first girlfriend day🥺 I wanted to do a little something for you..hope you liked this🩷 
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-box">
+            <p><strong>2. Far away under those lonely winter skies, there is a breathtaking dance of green and purple light that I've always dreamed of witnessing..and the very first time I told you about it, I promised that we would travel there to watch it together. What are we going to see? ✨🌌</strong></p>
+            <input type="text" id="ans2" placeholder="Type your answer...">
+            <button onclick="checkAnswer(2, 'aurora')">Unlock</button>
+            <div id="para2" class="secret-paragraph">
+                <strong>Unlocked! 🔓</strong><br>
+                "Aurora", just the name of it feels so dreamy🫠. Ever since I saw you in my dream, called you my girlfriend. Some spark was lit in this heart 🫠 I was able to feel. This world felt beautiful all of a sudden.. ever since I saw you in that dream... and many that came further. I realised the word "dreamy" for me changed its meaning. Whats dreamy now is to wake up knowing I have you🫠🫠🩷 ...that you care for me heal me. whats dreamy is how you simply exists🩷. I've had many travelling dreams like aurora. Now they have changed. My dream is to travel around the world, watch the night skies.. lay down under those blue and green lights but most of all🫠 I want to do them with you. That is my dream, to be itta capable🫠 ki I can take you around the world. and I can always embrace your beauty. 👉🏻👈🏻🥺 mhmm that was it me tried mah besttt fol thiss🥺💋 hope uh like it🤭
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function checkAnswer(qNumber, correctAnswer) {
+            const userinput = document.getElementById('ans' + qNumber).value.toLowerCase().trim();
+            const paragraph = document.getElementById('para' + qNumber);
+            
+            if (userinput === correctAnswer) {
+                paragraph.style.display = 'block';
+            } else {
+                alert('Not quite! Try again, love. 💕');
+            }
+        }
+    </script>
+
+</body>
+</html>
